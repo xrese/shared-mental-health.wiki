@@ -40,3 +40,8 @@ To develop a cross-platform mobile app that will help provide information and as
 * **Static Analysis:**
   - [SonarQube](https://sonarqube.org)
   - Rider built in capabilities
+* Repository:
+  - We will be using Git and GitHub, of course, but I would suggest using a tool such as [GitKraken](https://www.gitkraken.com/) UI for handling git
+  - We will also be using Git flow, I would suggest the following tools to help you manage this:
+    * [nvie's gitflow extensions](https://github.com/nvie/gitflow)
+    * [Git Kraken's Git Flow Extension](https://support.gitkraken.com/git-workflows-and-extensions/git-flow/)
