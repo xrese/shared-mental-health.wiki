@@ -6,14 +6,16 @@ A Simple Bulleted list of the features requested by our Stakeholders. This list 
 
 ### MVP
 
-### Beyon MVP
+### Beyond MVP
 
 ## User Stories
 
 Each feature in the feature list is revised into a User Story. These stories have the following template:
 
 ```
-As a [who wants to accomplish something] I want to [what they want to accomplish] So that (why they want to accomplish that thing)
+As a [who wants to accomplish something] 
+I want to [what they want to accomplish]
+So that (why they want to accomplish that thing)
 
 Acceptance Criteria: (conditions that the product must meet to be accepted by the who)
 Scenario: (name of scenario)
