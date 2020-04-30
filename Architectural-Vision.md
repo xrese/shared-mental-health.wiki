@@ -32,7 +32,7 @@ To develop a cross-platform mobile app that will help provide information and as
   - BDD: [TestStack BDDfy](https://github.com/TestStack/TestStack.BDDfy)
   - Spec: [SpecFlow](https://specflow.org/)
   - Coverage: [JetBrains dotCover](https://www.jetbrains.com/dotcover/)
-  - Mutation: [Styker-Mutator](https://stryker-mutator.io/stryker-net/)
+  - Mutation: [Stryker-Mutator](https://stryker-mutator.io/stryker-net/)
 * **Coding Standard/Style:**
   - [MS Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
   - [Aviva Coding Conventions](https://csharpcodingguidelines.com/)
