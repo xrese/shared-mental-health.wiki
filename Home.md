@@ -4,12 +4,13 @@
 
 **Team Members:**
 
-  - Isaac Griffith, Ph.D.: Team Manager and Project Architect (grifisaa@isu.edu)
+  - Isaac Griffith, Ph.D.
+  - Paul Bodily, Ph.D.
 
 **Team Roles:**
 
-  - Team Leader:
-  - Software Design and Architecture:
+  - Team Manager: IDG
+  - Software Design and Architecture: IDG
   - Testing:
   - Implementation:
   - Documentation:
@@ -17,8 +18,6 @@
   - Quality Analysis:
 
 ### Vision Statement
-
-### Feature List
 
 ### Tools and Technologies Used
 
@@ -32,3 +31,5 @@
   - Spec: [SpecFlow](https://specflow.org/)
   - Coverage: [JetBrains dotCover](https://www.jetbrains.com/dotcover/)
   - Mutation: [Styker-Mutator](https://stryker-mutator.io/stryker-net/)
+
+### Feature List
