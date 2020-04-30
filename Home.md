@@ -34,7 +34,7 @@
 * **Coding Standard/Style:**
   - [MS Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
   - [Aviva Coding Conventions](https://csharpcodingguidelines.com/)
-  - *Enforcement Tool*: [StyleCop for Resharper](https://github.com/StyleCop)
+  - *Enforcement Tool*: [StyleCop for Resharper](https://github.com/StyleCop) [built-in to rider](https://www.jetbrains.com/help/rider/StyleCop_Styles.html)
 * **Static Analysis:**
   - [SonarQube](https://sonarqube.org)
   - Rider built in capabilities
