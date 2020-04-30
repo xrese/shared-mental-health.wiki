@@ -1,6 +1,6 @@
-The project will follow a fairly standard Scrum process with a few modifications.
+The project will follow a fairly standard Scrum process with a few modifications. Additionally, this project will strictly adhere to the git management guidelines of [GitFlow](https://datasift.github.io/gitflow/IntroducingGitFlow.html). 
 
-### Modifications
+### Scrum Modifications
 
 
 ## General Goals
