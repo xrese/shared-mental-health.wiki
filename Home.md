@@ -31,5 +31,12 @@
   - Spec: [SpecFlow](https://specflow.org/)
   - Coverage: [JetBrains dotCover](https://www.jetbrains.com/dotcover/)
   - Mutation: [Styker-Mutator](https://stryker-mutator.io/stryker-net/)
+* **Coding Standard/Style:**
+  - [MS Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
+  - [Aviva Coding Conventions](https://csharpcodingguidelines.com/)
+  - *Enforcement Tool*: [StyleCop for Resharper](https://github.com/StyleCop)
+* **Static Analysis:**
+  - [SonarQube](https://sonarqube.org)
+  - Rider built in capabilities
 
 ### Feature List
