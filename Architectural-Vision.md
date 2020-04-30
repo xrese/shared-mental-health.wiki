@@ -40,5 +40,3 @@ To develop a cross-platform mobile app that will help provide information and as
 * **Static Analysis:**
   - [SonarQube](https://sonarqube.org)
   - Rider built in capabilities
-
-### Feature List
