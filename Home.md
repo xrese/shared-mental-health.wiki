@@ -19,3 +19,11 @@
 ### Vision Statement
 
 ### Feature List
+
+### Tools and Technologies Used
+
+* **Dependency Management:** NuGet
+* **Build:** dotnet core
+* **Framework:** Xamarin (Rider Package)
+* **IDE:** JetBrains Rider
+* **Platforms:** iOS 11+, Android API level 
