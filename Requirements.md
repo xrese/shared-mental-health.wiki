@@ -26,3 +26,22 @@ Scenario: (name of scenario)
 ```
 
 ## Use Cases
+
+Use case descriptions will be provided to further describe the requirements, of key features, which could not be captured by a user story. Each Use Case description will use the following template:
+
+```
+Name:
+Short Description
+Pre-conditions:
+Post-conditions:
+Error-conditions:
+Error State:
+Trigger:
+Actor(s):
+Sequence:
+ 1.
+ 2.
+ n.
+Alternatives:
+Optional:
+```
