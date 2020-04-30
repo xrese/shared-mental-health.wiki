@@ -19,6 +19,8 @@
 
 ### Vision Statement
 
+To develop a cross-platform mobile app that will help provide information and assist individuals in rural communities with suicide prevention. Additionally, we want to facilitate the development of a general framework of Mobile Health Information decision support tools to help both practitioners guide individuals and individuals to guide themselves towards making smart and healthy choices.
+
 ### Tools and Technologies Used
 
 * **Dependency Management:** [NuGet](https://docs.microsoft.com/en-us/nuget/install-nuget-client-tools)
