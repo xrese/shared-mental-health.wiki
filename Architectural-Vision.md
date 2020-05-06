@@ -45,3 +45,7 @@ To develop a cross-platform mobile app that will help provide information and as
   - We will also be using Git flow, I would suggest the following tools to help you manage this:
     * [nvie's gitflow extensions](https://github.com/nvie/gitflow)
     * [Git Kraken's Git Flow Extension](https://support.gitkraken.com/git-workflows-and-extensions/git-flow/)
+
+# Dotnet Core
+
+[.NET Core Documentation](https://docs.microsoft.com/en-us/dotnet/core/)
