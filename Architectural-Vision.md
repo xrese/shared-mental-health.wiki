@@ -23,29 +23,16 @@ To develop a cross-platform mobile app that will help provide information and as
 
 ### Tools and Technologies Used
 
-* **Dependency Management:** [NuGet](https://docs.microsoft.com/en-us/nuget/install-nuget-client-tools)
-* **Build:** [dotnet core](https://docs.microsoft.com/en-us/dotnet/core/tools/dotnet-build)
-* **Framework:** [Xamarin (Rider Package)](https://www.jetbrains.com/help/rider/Xamarin.html)
-* **IDE:** [JetBrains Rider](https://www.jetbrains.com/rider/)
-* **Platforms:** iOS 11+, Android API level
-* **Testing:**
-  - BDD: [TestStack BDDfy](https://github.com/TestStack/TestStack.BDDfy)
-  - Spec: [SpecFlow](https://specflow.org/)
-  - Coverage: [JetBrains dotCover](https://www.jetbrains.com/dotcover/)
-  - Mutation: [Stryker-Mutator](https://stryker-mutator.io/stryker-net/)
-* **Coding Standard/Style:**
-  - [MS Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions)
-  - [Aviva Coding Conventions](https://csharpcodingguidelines.com/)
-  - *Enforcement Tool*: [StyleCop for Resharper](https://github.com/StyleCop) [built-in to rider](https://www.jetbrains.com/help/rider/StyleCop_Styles.html)
-* **Static Analysis:**
-  - [SonarQube](https://sonarqube.org)
-  - Rider built in capabilities
+* **Dependency Management:** [pub.dev]()
+* **Build:** [flutter build]()
+* **Framework:** [Flutter]()
+* **IDE:** [Android Studio]()
+* **Platforms:** iOS 11+, Android API 26+ (Oreo)
+* **Testing:** [Flutter Testing](https://flutter.dev/docs/testing)
+* **Coding Standard/Style:** [Flutter Style Guide](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo)
+* **Static Analysis:** Android Studio built in capabilities
 * Repository:
   - We will be using Git and GitHub, of course, but I would suggest using a tool such as [GitKraken](https://www.gitkraken.com/) UI for handling git
   - We will also be using Git flow, I would suggest the following tools to help you manage this:
     * [nvie's gitflow extensions](https://github.com/nvie/gitflow)
     * [Git Kraken's Git Flow Extension](https://support.gitkraken.com/git-workflows-and-extensions/git-flow/)
-
-# Dotnet Core
-
-[.NET Core Documentation](https://docs.microsoft.com/en-us/dotnet/core/)
