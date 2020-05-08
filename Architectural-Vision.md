@@ -27,6 +27,11 @@ To develop a cross-platform mobile app that will help provide information and as
 * **Build:** [flutter build]()
 * **Framework:** [Flutter]()
 * **IDE:** [Android Studio]()
+* **UI Design:**
+  - Mockups: Balsamiq
+  - Generation: [Flutter Studio](https://flutterstudio.app/)
+  - Other tools: [https://www.codementor.io/@sagarshende23/11-best-flutter-development-tools-you-will-need-as-a-beginner-11ohdg1bxw]
+  - [Widget-Maker](https://www.widgetmaker.dev/) - Windows only!
 * **Platforms:** iOS 11+, Android API 26+ (Oreo)
 * **Testing:** [Flutter Testing](https://flutter.dev/docs/testing)
 * **Coding Standard/Style:** [Flutter Style Guide](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo)
