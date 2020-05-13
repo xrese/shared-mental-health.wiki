@@ -1,21 +1,21 @@
 **Project Title:** Shared Mental Health
 
-**Team Name:** ISU XRESE
+**Team Name:** ISU XRESE-SMH
 
 **Team Members:**
 
-  - Isaac Griffith, Ph.D.
+  - Isaac Griffith, MSc
   - Paul Bodily, Ph.D.
 
 **Team Roles:**
 
   - Team Manager: IDG
   - Software Design and Architecture: IDG
-  - Testing:
-  - Implementation:
-  - Documentation:
-  - UI Design: 
-  - Quality Analysis:
+  - Testing: IDG PMB
+  - Implementation: IDG PMB
+  - Documentation: IDG
+  - UI Design: IDG
+  - Quality Analysis: IDG
 
 ### Vision Statement
 
