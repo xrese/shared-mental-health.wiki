@@ -2,7 +2,7 @@
 
 ![Domain Model](images/model.png "Domain Model")
 
-#### Key Domain conditions
+#### Key Domain Concepts
 
 * **Patient** - A placeholder which represents the patient. The patient has an assigned id number which in no way relates back to the person, but simply serves to note the current user of the application. This serves only for anonymous data collection.
 
