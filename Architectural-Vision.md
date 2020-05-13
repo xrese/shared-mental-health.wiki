@@ -23,6 +23,7 @@ To develop a cross-platform mobile app that will help provide information and as
 
 ### Tools and Technologies Used
 
+* **Base Language:** Dart
 * **Dependency Management:** [pub.dev]()
 * **Build:** [flutter build]()
 * **Framework:** [Flutter]()
@@ -30,13 +31,13 @@ To develop a cross-platform mobile app that will help provide information and as
 * **UI Design:**
   - Mockups: Balsamiq
   - Generation: [Flutter Studio](https://flutterstudio.app/)
-  - Other tools: [https://www.codementor.io/@sagarshende23/11-best-flutter-development-tools-you-will-need-as-a-beginner-11ohdg1bxw]
+  - Other tools: [11 of the Best Flutter Dev Tools](https://www.codementor.io/@sagarshende23/11-best-flutter-development-tools-you-will-need-as-a-beginner-11ohdg1bxw)
   - [Widget-Maker](https://www.widgetmaker.dev/) - Windows only!
 * **Platforms:** iOS 11+, Android API 26+ (Oreo)
 * **Testing:** [Flutter Testing](https://flutter.dev/docs/testing)
 * **Coding Standard/Style:** [Flutter Style Guide](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo)
 * **Static Analysis:** Android Studio built in capabilities
-* Repository:
+* **Repository:**
   - We will be using Git and GitHub, of course, but I would suggest using a tool such as [GitKraken](https://www.gitkraken.com/) UI for handling git
   - We will also be using Git flow, I would suggest the following tools to help you manage this:
     * [nvie's gitflow extensions](https://github.com/nvie/gitflow)
