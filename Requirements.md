@@ -52,6 +52,15 @@ Scenario: (name of scenario)
    - **And:** A description of the purpose of the app is provided
    - **And:** A next button is shown to allow them to move to information gathering
 
+4. **Story:** As a patient I want to be able to exit back to the welcome screen at any time so that I do not feel too much pressure on making any decision
+
+  **Acceptance Criteria:**
+  - **Scenario:** Exit to Welcome at ANY time
+  - **Given:** User is on any screen (excluding a popup) of the app
+  - **When:** User presses the Exit button (floating action button)
+  - **Then:** The welcome screen is presented
+  - **And:** They must restart the process
+  - **But:** They may by-pass the understanding section
 
 
 ## Use Cases

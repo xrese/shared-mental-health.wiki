@@ -40,13 +40,24 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
 ### Iteration 03 - TDD / Coding Sprint
 
 * **Artifacts**
+  - Initial Screens for each section of app implemented
+  - Ability to load the required data from the mobile file system
+  - CHANGELOG.md added and updated
+  - README.md added and updated
+  - Wiki updated
+  - Initial BDD tests added
+  - Initial TDD tests added
 
 * **Goals**
   - Fully automated build using either GitHub Actions, Travis CI, or Code Magic
+  - Implemented the base screens and ability to load data
 
 ### Iteration 04 - TDD / Coding Sprint
 
 * **Artifacts**
+  - CHANGELOG.md updated
+  - README.md updated
+  - Wiki Updated
 
 * **Goals**
   - Fully automated build
@@ -58,6 +69,7 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
 
 * **Goals**
   - Initial release for review by stakeholders
+  - Conduct first release review
 
 ### Iteration 06 - MVP Release
 
@@ -65,3 +77,4 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
 
 * **Goals**
   - Initial release to a single market
+  - Conduct second release review
