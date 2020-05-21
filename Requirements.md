@@ -6,7 +6,36 @@ A Simple Bulleted list of the features requested by our Stakeholders. This list 
 
 ### MVP
 
+* An app which can be used to serve multiple mental health issue decision making processes.
+* Focus is on Three Phases
+  1. Understanding the mental health issue:
+     - Causes of the mental health issue
+     - Symptoms of the mental health issue
+     - Treatments available for this mental health issue
+  2. Making a decision about this mental health issue
+     - Identifying those symptoms that bother the patient the most
+     - Identifying those treatments a patient is most interested in
+     - Identifying those treatments a patient is lest interested in
+  3. Understanding the decision made
+     - Allow the patient to articulate why a selected most interested in treatment is advantageous
+     - Allow the patient to articulate why a selected least interested in treatment is disadvantageous
+     - Allow the patient to evaluate other potential needs
+     - Finally, summarize the overall decision to the patient and allow them to discuss this with their provider
+* Causes, Symptoms, and Treatments all have the following characteristics, which can be loaded from a file at runtime
+  - A picture
+  - A name
+  - A description
+* The Welcome Screen information can be loaded from a file at runtime and consists of:
+  - A description
+  - A background image
+* The Instructions for the decision section can be loaded at runtime
+* The other needs section(s) can also be loaded at runtime
+* Patient data should be collected to help improve the app and ability to help patients make decisions
+  - This information is not specifically tied to an actual individual, but rather anonymous user data.
+
 ### Beyond MVP
+
+* Machine Learning to improve the decision making process
 
 ## User Stories
 
