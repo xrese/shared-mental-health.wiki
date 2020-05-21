@@ -103,6 +103,53 @@ Scenario: (name of scenario)
    - **Then:** A popup displaying a description of the treatment will open
    - **And:** The rest of the app is darkened to allow focus to be on the popup
 
+   **Acceptance Criteria:** User wishes to reset selections
+   - **Given:** User has selected one or more treatment options
+   - **And:** User is unsatisfied with selections and wants to start over
+   - **When:** User taps on the reset button
+   - **Then:** All selected treatments will return to their original unmarked status
+
+   **Acceptance Criteria:** User wishes to move forward in the process
+   - **Given:** User is shown a list of treatments
+   - **When:** User has selected at least N items (where N is specified by the settings)
+   - **Then:** The next button will transition from inactive (gray) to active (main color)
+
+   **Acceptance Criteria:** User moves on in the process
+   - **Given:** User is done selecting items
+   - **When:** User has tapped the "Next" button
+   - **Then:** The screen transitions to the next screen in the phase, or the next phase
+
+5. **Story:** As a patient I want to be able to select those treatments that I am least interested in so that I can discuss this options with my provider
+
+   **Acceptance Criteria:** Selecting treatments *least* interested in
+   - **Given:** User is shown a list of treatments
+   - **And:** User is informed that they should select those they are **least** interested in
+   - **When:** User selects by tapping on a treatment
+   - **Then:** The treatment is adorned with a colored (red) 'X'
+
+   **Acceptance Criteria:** User wants more info
+   - **Given:** User is shown a list of treatments
+   - **And:** User is informed that they should select those they are **most** interested in
+   - **And:** User wants more information about a given treatment
+   - **When:** User selects by pressing and holding on a treatment option
+   - **Then:** A popup displaying a description of the treatment will open
+   - **And:** The rest of the app is darkened to allow focus to be on the popup
+
+   **Acceptance Criteria:** User wishes to reset selections
+   - **Given:** User has selected one or more treatment options
+   - **And:** User is unsatisfied with selections and wants to start over
+   - **When:** User taps on the reset button
+   - **Then:** All selected treatments will return to their original unmarked status
+
+   **Acceptance Criteria:** User wishes to move forward in the process
+   - **Given:** User is shown a list of treatments
+   - **When:** User has selected at least N items (where N is specified by the settings)
+   - **Then:** The next button will transition from inactive (gray) to active (main color)
+
+   **Acceptance Criteria:** User moves on in the process
+   - **Given:** User is done selecting items
+   - **When:** User has tapped the "Next" button
+   - **Then:** The screen transitions to the next screen in the phase, or the next phase
 
 ## Use Cases
 
