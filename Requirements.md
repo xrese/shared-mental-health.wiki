@@ -87,6 +87,22 @@ Scenario: (name of scenario)
    - **And:** They must restart the process
    - **But:** They may by-pass the understanding section
 
+5. **Story:** As a patient I want to be able to select those treatments that I am most interested in so that I can discuss these options with my provider
+
+   **Acceptance Criteria:** Selecting treatments *most* interested in
+   - **Given:** User is shown a list of treatments
+   - **And:** User is informed that they should select those they are **most** interested in
+   - **When:** User selects by tapping on a treatment
+   - **Then:** The treatment is adorned with a colored (blue) star (blue was selected for color-blindness purposes)
+
+   **Acceptance Criteria:** User wants more info
+   - **Given:** User is shown a list of treatments
+   - **And:** User is informed that they should select those they are **most** interested in
+   - **And:** User wants more information about a given treatment
+   - **When:** User selects by pressing and holding on a treatment option
+   - **Then:** A popup displaying a description of the treatment will open
+   - **And:** The rest of the app is darkened to allow focus to be on the popup
+
 
 ## Use Cases
 
