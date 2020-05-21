@@ -19,7 +19,7 @@
 
 ### Vision Statement
 
-To develop a cross-platform mobile app that will help provide information and assist individuals in rural communities with suicide prevention. Additionally, we want to facilitate the development of a general framework of Mobile Health Information decision support tools to help both practitioners guide individuals and individuals to guide themselves towards making smart and healthy choices.
+To develop a cross-platform mobile app that will help provide information and assist individuals with mental health decision making. The goal is the development of a general framework of Mobile Health Information decision support tools which utilize "packages" to provide new mental health issues. This tool can help both practitioners guide individuals and individuals to guide themselves towards making smart and healthy choices.
 
 ### Tools and Technologies Used
 
