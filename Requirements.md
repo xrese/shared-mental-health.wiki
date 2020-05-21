@@ -56,8 +56,7 @@ Scenario: (name of scenario)
 
 1. **Story:** As a patient I want to be provided information on causes of XX so that I can understand what they are and how they affect me.
 
-   **Acceptance Criteria:**
-   - **Scenario:** Show cause info popup
+   **Acceptance Criteria:** Show cause info popup
    - **Given:** A listing of causes
    - **When:** The user selects one (by tapping on its name/picture)
    - **Then:** A popup displaying a description of that cause is shown
@@ -65,8 +64,7 @@ Scenario: (name of scenario)
 
 2. **Story:** As a patient I want to be provided information on the symptoms of XX so that I can understand what they are and how they may affect me.
 
-   **Acceptance Criteria:**
-   - **Scenario:** Show symptom info popup
+   **Acceptance Criteria:** Show symptom info popup
    - **Given:** A listing of symptoms
    - **When:** The user selects one (by tapping on its name/picture)
    - **Then:** A popup displaying a description of that symptom is shown
@@ -74,8 +72,7 @@ Scenario: (name of scenario)
 
 3. **Story:** As a patient I want to be warmly welcomed to the app so that I feel I can use this app to discover more about XX and discuss openly
 
-   **Acceptance Criteria:**
-   - **Scenario:** The Welcoming Screen
+   **Acceptance Criteria:** The Welcoming Screen
    - **Given:** User starts the app
    - **Then:** A welcome screen displaying a warm background is shown
    - **And:** A description of the purpose of the app is provided
@@ -83,8 +80,7 @@ Scenario: (name of scenario)
 
 4. **Story:** As a patient I want to be able to exit back to the welcome screen at any time so that I do not feel too much pressure on making any decision
 
-   **Acceptance Criteria:**
-   - **Scenario:** Exit to Welcome at ANY time
+   **Acceptance Criteria:** Exit to Welcome at ANY time
    - **Given:** User is on any screen (excluding a popup) of the app
    - **When:** User presses the Exit button (floating action button)
    - **Then:** The welcome screen is presented
