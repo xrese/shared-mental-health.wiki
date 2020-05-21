@@ -21,6 +21,11 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
   - Definition of team roles
   - Finalization of the Tools and Technologies used
 
+* **Stakeholder Review**
+  - Review and Refinement of User Stories
+  - Review and Refinement of UI Design
+  - Review and Refinement of Domain Model
+
 ### Iteration 02 - Feedback Improved Design and Initial Coding
 
 * **Artifacts**
@@ -31,6 +36,7 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
   - Sequence Diagrams for key Use Cases
   - Initial Tests defined for Acceptance Criteria
   - Initial prototyping of UI
+  - Develop Initial Content Creation Tool
 
 * **Goals**
   - Requirements fully defined
@@ -47,6 +53,7 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
   - Wiki updated
   - Initial BDD tests added
   - Initial TDD tests added
+  - Main UI Components of Package Tool complete
 
 * **Goals**
   - Fully automated build using either GitHub Actions, Travis CI, or Code Magic
@@ -58,6 +65,7 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
   - CHANGELOG.md updated
   - README.md updated
   - Wiki Updated
+  - Content Package Tool Completed
 
 * **Goals**
   - Fully automated build
@@ -66,15 +74,26 @@ This project will begin with an initial 6 iterations to go from Zero To MVP. All
 ### Iteration 05 - Initial Alpha Release
 
 * **Artifacts**
+  - CHANGELOG.md updated
+  - README.md updated
+  - Wiki Updated
+  - Content Package Tool Installation component works
 
 * **Goals**
   - Initial release for review by stakeholders
   - Conduct first release review
+  - Manual ability to deploy to Android and Apple Play Stores
 
 ### Iteration 06 - MVP Release
 
 * **Artifacts**
+  - CHANGELOG.md updated
+  - README.md updated
+  - Wiki Updated
+  - App deployable to Android and Apple Play Stores
+  - Content Package Tool Installable on Mac, Windows, Linux
 
 * **Goals**
   - Initial release to a single market
   - Conduct second release review
+  - Automated Deployment to Android/Apple Play Stores
