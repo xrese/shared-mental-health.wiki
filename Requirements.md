@@ -137,16 +137,16 @@ A Simple Bulleted list of the features requested by our Stakeholders. This list 
 
 8. **User Story:** As a provider I want to be able to configure the application options to better optimize the discussions I have with my patients.
 
-  **Acceptance Criteria Scenario:** Open the app settings
-  - **Given:** Provider wants to update settings
-  - **When:** Provider selects settings from the drawer
-  - **And:** Provider has entered their settings code
-  - **Then:** Show the settings page
+   **Acceptance Criteria Scenario:** Open the app settings
+   - **Given:** Provider wants to update settings
+   - **When:** Provider selects settings from the drawer
+   - **And:** Provider has entered their settings code
+   - **Then:** Show the settings page
 
-  **Acceptance Criteria Scenario:** Update the app settings
-  - **Given:** Provider has settings page open
-  - **When:** Provider changes a setting
-  - **Then:** Settings are immediately updated and affect app operation
+   **Acceptance Criteria Scenario:** Update the app settings
+   - **Given:** Provider has settings page open
+   - **When:** Provider changes a setting
+   - **Then:** Settings are immediately updated and affect app operation
 
 ## Use Cases
 
