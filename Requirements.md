@@ -39,63 +39,65 @@ A Simple Bulleted list of the features requested by our Stakeholders. This list 
 
 ## User Stories
 
-Each feature in the feature list is revised into a User Story. These stories have the following template:
+1. **User Story:** As a patient I want to be provided information on causes of XX so that I can understand what they are and how they affect me.
 
-```
-As a [who wants to accomplish something]
-I want to [what they want to accomplish]
-So that (why they want to accomplish that thing)
-
-Acceptance Criteria: (conditions that the product must meet to be accepted by the who)
-Scenario: (name of scenario)
-- Given (some precondition which identifies the starting state)
-- When (I do some action - be specific)
-- Then (I expect some result - the outcome of the when)
-- And (used to continue any of the previous statements)
-```
-
-1. **Story:** As a patient I want to be provided information on causes of XX so that I can understand what they are and how they affect me.
-
-   **Acceptance Criteria:** Show cause info popup
+   **Acceptance Criteria Scenario:** Show cause info popup
    - **Given:** A listing of causes
    - **When:** The user selects one (by tapping on its name/picture)
    - **Then:** A popup displaying a description of that cause is shown
    - **And:** The rest of the app is darkened to allow focus to be on the popup
 
-2. **Story:** As a patient I want to be provided information on the symptoms of XX so that I can understand what they are and how they may affect me.
 
-   **Acceptance Criteria:** Show symptom info popup
+2. **User Story:** As a patient I want to be provided information on the symptoms of XX so that I can understand what they are and how they may affect me.
+
+   **Acceptance Criteria Scenario:** Show symptom info popup
    - **Given:** A listing of symptoms
    - **When:** The user selects one (by tapping on its name/picture)
    - **Then:** A popup displaying a description of that symptom is shown
    - **And:** The rest of the app is darkened to allow focus to be on the popup
 
-3. **Story:** As a patient I want to be warmly welcomed to the app so that I feel I can use this app to discover more about XX and discuss openly
 
-   **Acceptance Criteria:** The Welcoming Screen
+3. **User Story:** As a patient I want to be warmly welcomed to the app so that I feel I can use this app to discover more about XX and discuss openly
+
+   **Acceptance Criteria Scenario:** The Welcoming Screen
    - **Given:** User starts the app
    - **Then:** A welcome screen displaying a warm background is shown
    - **And:** A description of the purpose of the app is provided
    - **And:** A next button is shown to allow them to move to information gathering
 
-4. **Story:** As a patient I want to be able to exit back to the welcome screen at any time so that I do not feel too much pressure on making any decision
 
-   **Acceptance Criteria:** Exit to Welcome at ANY time
+4. **User Story:** As a patient I want to be able to exit back to the welcome screen at any time so that I do not feel too much pressure on making any decision
+
+   **Acceptance Criteria Scenario:** Exit to Welcome at ANY time
    - **Given:** User is on any screen (excluding a popup) of the app
    - **When:** User presses the Exit button (floating action button)
    - **Then:** The welcome screen is presented
    - **And:** They must restart the process
    - **But:** They may by-pass the understanding section
 
-5. **Story:** As a patient I want to be able to select those treatments that I am most interested in so that I can discuss these options with my provider
 
-   **Acceptance Criteria:** Selecting treatments *most* interested in
+5. **User Story:** As a patient I want to transition to the next screen in the process so that I can move forward
+
+   **Acceptance Criteria Scenario:** User wishes to move forward in the process
+   - **Given:** User is on a *main screen* of the process
+   - **When:** User has completed all required tasks for that screen
+   - **Then:** The next button will transition from inactive (gray) to active (main color)
+
+   **Acceptance Criteria Scenario:** User moves on in the process
+   - **Given:** User has completed all tasks for the current screen
+   - **When:** User taps the "Next" button
+   - **Then:** The screen transitions to the next screen in the phase, or the next phase
+
+
+6. **User Story:** As a patient I want to be able to select those treatments that I am most interested in so that I can discuss these options with my provider
+
+   **Acceptance Criteria Scenario:** Selecting treatments *most* interested in
    - **Given:** User is shown a list of treatments
    - **And:** User is informed that they should select those they are **most** interested in
    - **When:** User selects by tapping on a treatment
    - **Then:** The treatment is adorned with a colored (blue) star (blue was selected for color-blindness purposes)
 
-   **Acceptance Criteria:** User wants more info
+   **Acceptance Criteria Scenario:** User wants more info
    - **Given:** User is shown a list of treatments
    - **And:** User is informed that they should select those they are **most** interested in
    - **And:** User wants more information about a given treatment
@@ -103,31 +105,22 @@ Scenario: (name of scenario)
    - **Then:** A popup displaying a description of the treatment will open
    - **And:** The rest of the app is darkened to allow focus to be on the popup
 
-   **Acceptance Criteria:** User wishes to reset selections
+   **Acceptance Criteria Scenario:** User wishes to reset selections
    - **Given:** User has selected one or more treatment options
    - **And:** User is unsatisfied with selections and wants to start over
    - **When:** User taps on the reset button
    - **Then:** All selected treatments will return to their original unmarked status
 
-   **Acceptance Criteria:** User wishes to move forward in the process
-   - **Given:** User is shown a list of treatments
-   - **When:** User has selected at least N items (where N is specified by the settings)
-   - **Then:** The next button will transition from inactive (gray) to active (main color)
 
-   **Acceptance Criteria:** User moves on in the process
-   - **Given:** User is done selecting items
-   - **When:** User has tapped the "Next" button
-   - **Then:** The screen transitions to the next screen in the phase, or the next phase
+7. **User Story:** As a patient I want to be able to select those treatments that I am least interested in so that I can discuss this options with my provider
 
-5. **Story:** As a patient I want to be able to select those treatments that I am least interested in so that I can discuss this options with my provider
-
-   **Acceptance Criteria:** Selecting treatments *least* interested in
+   **Acceptance Criteria Scenario:** Selecting treatments *least* interested in
    - **Given:** User is shown a list of treatments
    - **And:** User is informed that they should select those they are **least** interested in
    - **When:** User selects by tapping on a treatment
    - **Then:** The treatment is adorned with a colored (red) 'X'
 
-   **Acceptance Criteria:** User wants more info
+   **Acceptance Criteria Scenario:** User wants more info
    - **Given:** User is shown a list of treatments
    - **And:** User is informed that they should select those they are **most** interested in
    - **And:** User wants more information about a given treatment
@@ -135,21 +128,25 @@ Scenario: (name of scenario)
    - **Then:** A popup displaying a description of the treatment will open
    - **And:** The rest of the app is darkened to allow focus to be on the popup
 
-   **Acceptance Criteria:** User wishes to reset selections
+   **Acceptance Criteria Scenario:** User wishes to reset selections
    - **Given:** User has selected one or more treatment options
    - **And:** User is unsatisfied with selections and wants to start over
    - **When:** User taps on the reset button
    - **Then:** All selected treatments will return to their original unmarked status
 
-   **Acceptance Criteria:** User wishes to move forward in the process
-   - **Given:** User is shown a list of treatments
-   - **When:** User has selected at least N items (where N is specified by the settings)
-   - **Then:** The next button will transition from inactive (gray) to active (main color)
 
-   **Acceptance Criteria:** User moves on in the process
-   - **Given:** User is done selecting items
-   - **When:** User has tapped the "Next" button
-   - **Then:** The screen transitions to the next screen in the phase, or the next phase
+8. **User Story:** As a provider I want to be able to configure the application options to better optimize the discussions I have with my patients.
+
+  **Acceptance Criteria Scenario:** Open the app settings
+  - **Given:** Provider wants to update settings
+  - **When:** Provider selects settings from the drawer
+  - **And:** Provider has entered their settings code
+  - **Then:** Show the settings page
+
+  **Acceptance Criteria Scenario:** Update the app settings
+  - **Given:** Provider has settings page open
+  - **When:** Provider changes a setting
+  - **Then:** Settings are immediately updated and affect app operation
 
 ## Use Cases
 
