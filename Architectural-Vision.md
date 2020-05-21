@@ -30,6 +30,9 @@ To develop a cross-platform mobile app that will help provide information and as
 * **IDE:** [Android Studio]()
 * **UI Design:**
   - Mockups: Balsamiq
+  - [Flutter UI Layout Cheatsheet](https://medium.com/flutter-community/flutter-layout-cheat-sheet-5363348d037e)
+  - [Flutter Cheatsheet](https://gist.github.com/matteocrippa/3a8b84c7b49c10bc070e58a66860e83f)
+  - [Another Flutter Cheatsheet](https://howtodothisinflutter.com/)
   - Generation: [Flutter Studio](https://flutterstudio.app/)
   - Other tools: [11 of the Best Flutter Dev Tools](https://www.codementor.io/@sagarshende23/11-best-flutter-development-tools-you-will-need-as-a-beginner-11ohdg1bxw)
   - [Widget-Maker](https://www.widgetmaker.dev/) - Windows only!
