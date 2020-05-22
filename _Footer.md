@@ -1,0 +1,1 @@
+Copyright &copy; 2020 Isaac D. Griffith and Idaho State Univerisity
