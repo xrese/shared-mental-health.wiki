@@ -57,3 +57,88 @@ Because, we are assuming that non-programmers would be the lead creators of thes
 The following UI Sketch is the initial sketch of a tool that would facilitate the development of a content package for this app.
 
 ![Took Mockup](images/pkg_tool.png "Package Tool")
+
+## Content Data Structures
+
+#### app_data.yml
+
+```yaml
+app:
+  condition:
+    name: "Depression"
+    primary_color: #ffffff
+    secondary_color: #f0f0f0
+  welcome:
+    text: "...."
+    bg_image: app_images/bg.png
+  about:
+    text: "...."
+    logo: app_images/about_logo.png
+  decide_inst:
+    text: "...."
+    bg_image: app_images/decide_bg.png
+  understand:
+    text: "...."
+    intro_bg_image: app_images/und_intro_bg.png
+    other_sideline: app_images/other_sideline.png
+  thankyou:
+    text: "..."
+    bg_image: app_images/thankyou_bg.png
+```
+
+#### causes/data.yml
+
+```yaml
+causes:
+  group:
+    name: "name"
+    cause:
+      title: "title"
+      short_title: "short"
+      description: ""
+      icon: "images/group01/icons/xxx.png"
+      display_image: "images/group01/display/xxx.png"
+    cause:
+      title: "title2"
+      short_title: "short2"
+      description: ""
+      icon: "images/group01/icons/yyy.png"
+      display_image: "images/group01/display/yyy.png"
+```
+
+#### symptoms/data.yml
+
+```yaml
+symptoms:
+  symptom:
+    title: ""
+    short_title: ""
+    description: ""
+    icon: "images/icons/xxxx.png"
+    display_image: "images/display/xxxx.png"
+```
+
+#### treatments/data.yml
+
+```yaml
+treatments:
+  treatment:
+    title: ""
+    short_title: ""
+    description: ""
+    icon: "images/icons/yyyy.png"
+    display_images: "images/display/yyyy.png"
+```
+
+#### other_needs/data.yml
+
+```yaml
+other_needs:
+  need:
+    name: ""
+    question:
+      text: ""
+      type: yesno
+    ifyes:
+      text: ""
+```
