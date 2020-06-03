@@ -21,6 +21,8 @@
 
 To develop a cross-platform mobile app that will help provide information and assist individuals with mental health decision making. The goal is the development of a general framework of Mobile Health Information decision support tools which utilize "packages" to provide new mental health issues. This tool can help both practitioners guide individuals and individuals to guide themselves towards making smart and healthy choices.
 
+Help practitioner's and patients balance their needs and expert guidance.
+
 ### Tools and Technologies Used
 
 * **Base Language:** Dart
